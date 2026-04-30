@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Geist", sans-serif;
+  /* background-color: #f7278f; */
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
